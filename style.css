@@ -1,0 +1,317 @@
+
+:root {
+    --background: #f8fafc;
+    --surface: #ffffff;
+    --primary: #78b8df;
+    --primary-light: #eaf4fb;
+    --text: #263746;
+    --muted: #718096;
+    --border: #e2eaf0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    max-width: 1000px;
+    margin: auto;
+    padding: 24px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: 750;
+    letter-spacing: -1px;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    color: var(--muted);
+    font-size: 13px;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+/* MAIN */
+
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 0 28px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 530px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 680px;
+    padding: 80px 0;
+}
+
+.eyebrow {
+    color: #70a9cf;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 64px);
+    line-height: 1.15;
+    letter-spacing: -3px;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.intro {
+    color: var(--muted);
+    max-width: 460px;
+    font-size: 16px;
+    margin-bottom: 28px;
+}
+
+.link {
+    display: inline-block;
+    color: #4e9acb;
+    font-weight: 650;
+    border-bottom: 1px solid var(--primary);
+    padding-bottom: 4px;
+    transition: 0.2s ease;
+}
+
+.link:hover {
+    color: var(--text);
+    border-color: var(--text);
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 75px 0;
+    border-top: 1px solid var(--border);
+}
+
+.section h2 {
+    font-size: 30px;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+}
+
+.section > p:not(.eyebrow) {
+    color: var(--muted);
+    max-width: 600px;
+}
+
+/* PROJECTS */
+
+.project {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.project h3 {
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.project p,
+.project span {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* CONTACT */
+
+#contact .link {
+    margin-top: 22px;
+}
+
+/* FOOTER */
+
+footer {
+    max-width: 900px;
+    margin: 40px auto 0;
+    padding: 28px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 20px;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    main {
+        padding: 0 22px;
+    }
+
+    .hero {
+        min-height: 470px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .section h2 {
+        font-size: 26px;
+    }
+
+    .project {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    footer {
+        margin-top: 20px;
+    }
+}
+
+
+/* PROFILE CONTENT */
+
+#about > p:not(.eyebrow) {
+    margin-bottom: 18px;
+    line-height: 1.9;
+}
+
+/* PROJECT AND INTEREST ROWS */
+
+.project {
+    transition: padding-left 0.25s ease;
+}
+
+.project:hover {
+    padding-left: 8px;
+}
+
+.project span {
+    white-space: nowrap;
+    color: #78b8df;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* SECTION SPACING */
+
+.section h2 {
+    margin-bottom: 24px;
+}
+
+.section .eyebrow {
+    margin-bottom: 14px;
+}
+
+/* SELECTION */
+
+::selection {
+    background: #b9ddf2;
+    color: #263746;
+}
+
+/* ACCESSIBILITY */
+
+a:focus-visible {
+    outline: 2px solid #78b8df;
+    outline-offset: 5px;
+}
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 420px) {
+    .navbar {
+        align-items: flex-start;
+        gap: 16px;
+        flex-direction: column;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+    }
+}
+
+
+.contact-links {
+    display: flex;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.contact-links a {
+    color: #4e9acb;
+    font-weight: 650;
+    border-bottom: 1px solid #78b8df;
+    padding-bottom: 4px;
+}
+
+.contact-links a:hover {
+    color: #263746;
+}
+
+@media (max-width: 400px) {
+    .contact-links {
+        flex-wrap: wrap;
+    }
+}
